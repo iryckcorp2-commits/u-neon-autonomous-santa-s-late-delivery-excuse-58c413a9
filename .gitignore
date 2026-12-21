@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/output/
+transcripts.tar.gz
+kit.tar.gz
+wallet.json
+.env
